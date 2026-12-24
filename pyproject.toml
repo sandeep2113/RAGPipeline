@@ -9,16 +9,25 @@ authors = [
 requires-python = ">=3.14,<3.15"
 dependencies = [
     "chromadb>=1.5.9",
-    "ipykernel>=7.4.0",
+    "fastapi>=0.115",
     "langchain>=1.5.2",
     "langchain-community>=0.4.2",
     "langchain-core>=1.9.1",
     "langchain-groq>=1.2.1",
-    "openai>=3.65.0",
     "pymupdf>=2.2",
     "pypdf>=7.2.0",
+    "python-dotenv>=1.0",
+    "uvicorn>=0.30",
+]
+
+[project.optional-dependencies]
+embeddings = [
     "scikit-learn>=1.9.1",
     "sentence-transformers>=6.3.0",
+]
+notebook = [
+    "ipykernel>=7.4.0",
+    "openai>=3.65.0",
 ]
 
 [project.scripts]

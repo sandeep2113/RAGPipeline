@@ -6,6 +6,8 @@ pymupdf
 sentence-transformers
 chromadb
 langchain-groq
+fastapi
+uvicorn
 python-dotenv
 typesense
 langchain_openai

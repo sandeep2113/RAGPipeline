@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: ragpipeline
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: ragpipeline-data
+  namespace: ragpipeline
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 2Gi
